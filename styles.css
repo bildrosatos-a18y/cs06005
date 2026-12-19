@@ -1,15 +1,16 @@
 /* General styling */
 body {
-    font-family: Arial, sans-serif;
-    background-color: #f4f6f9;
-    color: #333333;
-    margin: 0;
-    padding: 0;
+	font-family: Arial, sans-serif;
+	background-color: #0F4C25;
+	color: #000000;
+    	margin: 0;
+	padding: 0;
+	font-size: 18px;
 }
 
 /* Header */
 header {
-    background-color: #ffffff;
+    background-color: ##04300E;
     padding: 25px;
 }
 
@@ -21,51 +22,66 @@ header {
 }
 
 #profile-photo {
-    width: 140px;
-    height: 140px;
+    width: 600px;
+    height: 600px;
     border-radius: 50%;
-    border: 3px solid #2c3e50;
+    border: 3px solid #062911;
 }
 
 #myAddress {
-
+	font-style: normal;
+	line-height: 5;
 }
 
 #myAddress h2 {
-
+	color: #000000
+	margin-bottom: 30px;
 }
 
 /* Navigation */
 .main-navigation {
-
+	text-align: center;
+	font-size: 22px;
+	padding: 13px;
 }
 
 .main-navigation a {
-
+	color: #000000;
+	text-decoration: underline;
+	margin: 0 12px;
+	font-weight: bold;
 }
 
 .main-navigation a:hover {
-
+	color: #FFFFFF;
 }
 
 /* Main content */
 main {
-
+	width: 98%;
+	margin: 3px auto;
 }
 
 /* Sections */
 section {
-
+	background-color: #023315;
+	padding: 12px;
+	margin-bottom: 11px;
+	border-radius: 30px;
+	border-left: 8px solid #000000;
 }
 
 /* Section headings */
 .highlighted {
-
+	color: #6B756E;
+	border-bottom: 5px solid #6B756E;
+	padding-bottom: 3px;
 }
 
 /* Lists */
 ul {
-
+	line-height: 3.2;
+	font-size: 20px;
 }
 
 /* Tables */
@@ -78,5 +94,9 @@ table, td, th {
 
 /* Footer */
 footer {
-
+	background-color: #032610;
+	color: #FFFFFF;
+	text-align: center;
+	padding: 12px;
+	margin-top: 58px;
 }
